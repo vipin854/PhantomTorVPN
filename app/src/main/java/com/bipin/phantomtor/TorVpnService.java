@@ -14,7 +14,7 @@ public class TorVpnService extends VpnService {
     public static final List<String> logs = Collections.synchronizedList(new ArrayList<String>());
 
     private ParcelFileDescriptor vpnIface;
-    private Process torProc, t2sProc;
+    private java.lang.Process torProc, t2sProc;
 
     @Override public int onStartCommand(Intent intent, int flags, int startId) {
         if (intent != null && "STOP".equals(intent.getAction())) {
